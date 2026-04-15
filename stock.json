@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "texte": "az",
+    "lien": "test.com",
+    "disponible": false
+  },
+  {
+    "id": 2,
+    "texte": "cd",
+    "lien": "fsfs",
+    "disponible": false
+  },
+  {
+    "id": 3,
+    "texte": "gdeg",
+    "lien": "dfg",
+    "disponible": false
+  },
+  {
+    "id": 4,
+    "texte": "Nous sommes revenus le lendemain tellement nous avons adoré la veille !   Tout est réuni : un accueil chaleureux, une équipe attentionnée et une cuisine maison pleine  de saveurs.  Les plats sont généreux, bien travaillés et réalisés avec des produits frais, ce qui fait toute la  différence.  Petite mention spéciale à notre serveuse Manon, solaire et aux petits soins.  Une adresse incontournable à Aigues-Mortes que nous recommandons les yeux fermés.  Nous reviendrons encore avec grand plaisir !",
+    "lien": "https://share.google/MXZYRHTb5Nn7WQDEa",
+    "disponible": false
+  },
+  {
+    "id": 5,
+    "texte": "Très bon maçon à Pont-Péan ! Travail sérieux, soigné et réalisé dans les délais. Chantier  propre et bonne communication du début à la fin.  Je recommande sans hésiter",
+    "lien": "https://share.google/AbDIc8u6mHsT3k8dZ",
+    "disponible": false
+  },
+  {
+    "id": 6,
+    "texte": "Une agence très professionnelle, je fais confiance pour ma voiture",
+    "lien": "https://share.google/V8tqtmyK1Upq5ULma",
+    "disponible": true
+  },
+  {
+    "id": 7,
+    "texte": "Intervention efficace pour la vente de mon appartement à Poissy. Mr Martin est réactif et  explique bien les résultats des diagnostics.",
+    "lien": "https://maps.app.goo.gl/KRg5eyNdpCRgEDB19",
+    "disponible": true
+  },
+  {
+    "id": 8,
+    "texte": "Je recommande vivement le centre Audioprothésiste Sarcelles - Mondial Audition.  Excellent audioprothésiste à Sarcelles, très professionnel et à l’écoute. Le bilan auditif est  complet, précis et réalisé avec du matériel de qualité. On se sent accompagné du début à la  fin, que ce soit pour un test auditif, un appareillage ou un suivi.  Le centre propose des solutions auditives modernes, adaptées à chaque besoin  (acouphènes, perte auditive, appareils auditifs discrets). L’accueil est chaleureux et le suivi  est vraiment sérieux, ce qui est rare.  Si vous cherchez un audioprothésiste à Sarcelles fiable, compétent et honnête, c’est  clairement la meilleure adresse.",
+    "lien": "https://maps.app.goo.gl/xUjt2YnFx9Yh89aa6",
+    "disponible": true
+  },
+  {
+    "id": 9,
+    "texte": "Très belle adresse à Auch ! Cuisine faite maison avec des produits frais et de saison, les  plats sont savoureux et changent régulièrement, ce qui est appréciable.  Le midi comme le soir, l’ambiance est conviviale, avec des tapas à partager et des soirées  animées le week-end. Idéal pour un repas entre amis, un anniversaire ou un moment festif.  Accueil chaleureux et service au top, je recommande",
+    "lien": "https://share.google/R1rhbIkwwN5Ly2aHg",
+    "disponible": true
+  }
+]
